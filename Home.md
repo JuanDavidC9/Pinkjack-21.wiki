@@ -1,5 +1,6 @@
 
-<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/7ff68eb5-e34b-4736-90a6-5ffa0b63c89a" />
+<img width="1024" height="434" alt="image" src="https://github.com/user-attachments/assets/01a6abe0-9255-4223-afe7-fe18a5a2b38c" />
+
 
 
 Proyecto Blackjack 21
